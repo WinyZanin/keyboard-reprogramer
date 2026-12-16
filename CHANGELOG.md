@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file. It is generated
 [Conventional Commits](https://www.conventionalcommits.org/) merged into `main`; don't edit
 new entries by hand. The project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0](https://github.com/WinyZanin/keyboard-reprogramer/compare/v0.4.0...v0.5.0) (2026-12-16)
+
+
+### Features
+
+* add "Do nothing" action to block a key ([#11](https://github.com/WinyZanin/keyboard-reprogramer/issues/11)) ([8659520](https://github.com/WinyZanin/keyboard-reprogramer/commit/8659520b6af04248c083482c27415ca61c6a57d4))
+
 ## [0.4.0](https://github.com/WinyZanin/keyboard-reprogramer/compare/v0.3.0...v0.4.0) (2026-11-26)
 
 
