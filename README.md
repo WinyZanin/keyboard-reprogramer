@@ -35,7 +35,7 @@ The installers aren't code-signed yet, so Windows SmartScreen may warn on first 
 
 1. Run `keyboard-reprogramer.exe`.
 2. Click **+ Add**. A new row appears, already waiting: **press the key** you want to reprogram (any physical key, including Print Screen, Pause, Menu or numeric keypad keys). **Esc** cancels.
-3. Choose the media action in the row's menu: Play/Pause, Next track, Previous track, Stop, Volume +, Volume - or Mute.
+3. Choose the media action in the row's menu: Play/Pause, Next track, Previous track, Stop, Volume +, Volume -, Mute or **Do nothing** (just disables the key).
 4. Repeat for as many keys as you want. In each row:
    - Click the key button to change it to another key.
    - **Disable/Enable** turns only that key off and on.

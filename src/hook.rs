@@ -5,7 +5,7 @@
 //!
 //! - **Remapping**: if the event belongs to a key with an active rule, it returns 1 (the
 //!   event is dropped and the original function doesn't happen) and fires the media action
-//!   via SendInput.
+//!   via SendInput (or nothing, for the "do nothing" action, which just blocks the key).
 //! - **Pause**: while the GUI captures a key (through regular window messages), the hook
 //!   passes everything through, so even an already remapped key reaches the window.
 //!
@@ -152,8 +152,8 @@ unsafe fn handle(kb: &KBDLLHOOKSTRUCT, msg: u32) -> Option<LRESULT> {
     let action = &ACTIONS[state.rule.action];
     if down {
         let was_pressed = std::mem::replace(&mut state.pressed, true);
-        if !was_pressed || action.repeat {
-            actions::send(action.vk);
+        if let Some(vk) = action.vk.filter(|_| !was_pressed || action.repeat) {
+            actions::send(vk);
         }
         if !was_pressed {
             // PostMessage doesn't block: the callback must return quickly.

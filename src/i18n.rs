@@ -235,7 +235,7 @@ static EN: Strings = Strings {
     log_autostart_off: "The app will no longer start with Windows",
     log_autostart_error: |err| format!("Could not change starting with Windows: {err}"),
 
-    action_names: ["Play/Pause", "Next track", "Previous track", "Stop", "Volume +", "Volume -", "Mute"],
+    action_names: ["Play/Pause", "Next track", "Previous track", "Stop", "Volume +", "Volume -", "Mute", "Do nothing"],
 
     key_win_left: "Windows (left)",
     key_win_right: "Windows (right)",
@@ -326,7 +326,7 @@ static PT_BR: Strings = Strings {
     log_autostart_off: "O app não vai mais iniciar com o Windows",
     log_autostart_error: |err| format!("Não foi possível alterar o início com o Windows: {err}"),
 
-    action_names: ["Play/Pause", "Próxima faixa", "Faixa anterior", "Stop", "Volume +", "Volume -", "Mudo"],
+    action_names: ["Play/Pause", "Próxima faixa", "Faixa anterior", "Stop", "Volume +", "Volume -", "Mudo", "Não fazer nada"],
 
     key_win_left: "Windows (esq.)",
     key_win_right: "Windows (dir.)",
