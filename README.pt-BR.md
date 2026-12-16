@@ -35,7 +35,7 @@ Os instaladores ainda não têm assinatura de código, então o SmartScreen do W
 
 1. Execute `keyboard-reprogramer.exe`.
 2. Clique em **+ Adicionar**. Uma linha nova aparece já esperando: **aperte a tecla** que quer reprogramar (qualquer tecla física, inclusive Print Screen, Pause, Menu ou teclas do teclado numérico). **Esc** cancela.
-3. Escolha a ação de mídia no menu da linha: Play/Pause, Próxima faixa, Faixa anterior, Stop, Volume +, Volume - ou Mudo.
+3. Escolha a ação de mídia no menu da linha: Play/Pause, Próxima faixa, Faixa anterior, Stop, Volume +, Volume -, Mudo ou **Não fazer nada** (só desativa a tecla).
 4. Repita para quantas teclas quiser. Em cada linha:
    - Clique no botão da tecla para trocar por outra.
    - **Desativar/Ativar** liga e desliga só aquela tecla.

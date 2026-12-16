@@ -11,21 +11,23 @@ use windows_sys::Win32::UI::Input::KeyboardAndMouse::{
 pub struct MediaAction {
     /// Stable identifier used in the configuration file. Never change an existing one.
     pub id: &'static str,
-    pub vk: u16,
+    /// Media key sent to the system; `None` = do nothing (the key is just blocked).
+    pub vk: Option<u16>,
     /// Repeats while the key is held down (useful for volume).
     pub repeat: bool,
 }
 
-pub const ACTION_COUNT: usize = 7;
+pub const ACTION_COUNT: usize = 8;
 
 pub const ACTIONS: [MediaAction; ACTION_COUNT] = [
-    MediaAction { id: "play_pause", vk: VK_MEDIA_PLAY_PAUSE, repeat: false },
-    MediaAction { id: "next_track", vk: VK_MEDIA_NEXT_TRACK, repeat: false },
-    MediaAction { id: "prev_track", vk: VK_MEDIA_PREV_TRACK, repeat: false },
-    MediaAction { id: "stop", vk: VK_MEDIA_STOP, repeat: false },
-    MediaAction { id: "volume_up", vk: VK_VOLUME_UP, repeat: true },
-    MediaAction { id: "volume_down", vk: VK_VOLUME_DOWN, repeat: true },
-    MediaAction { id: "mute", vk: VK_VOLUME_MUTE, repeat: false },
+    MediaAction { id: "play_pause", vk: Some(VK_MEDIA_PLAY_PAUSE), repeat: false },
+    MediaAction { id: "next_track", vk: Some(VK_MEDIA_NEXT_TRACK), repeat: false },
+    MediaAction { id: "prev_track", vk: Some(VK_MEDIA_PREV_TRACK), repeat: false },
+    MediaAction { id: "stop", vk: Some(VK_MEDIA_STOP), repeat: false },
+    MediaAction { id: "volume_up", vk: Some(VK_VOLUME_UP), repeat: true },
+    MediaAction { id: "volume_down", vk: Some(VK_VOLUME_DOWN), repeat: true },
+    MediaAction { id: "mute", vk: Some(VK_VOLUME_MUTE), repeat: false },
+    MediaAction { id: "none", vk: None, repeat: false },
 ];
 
 /// Index in `ACTIONS` of the action with the given `id`.
